@@ -1,0 +1,71 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>data · AI 인프라 위험 관리</title><style>
+:root{color-scheme:light dark;--ink:#202b35;--muted:#68727c;--line:#e1e5e8;--soft:#f6f7f8}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+main{max-width:1000px;padding:34px 24px 60px;margin:auto}header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:24px}
+h1{font-size:24px;letter-spacing:-.6px;margin:0 0 6px}h2{font-size:19px;margin:30px 0 12px}p{margin:10px 0}.muted,small{color:var(--muted);font-size:14px}
+nav{display:flex;gap:22px;margin-top:18px;flex-wrap:wrap}a{color:#34566b;text-underline-offset:4px}nav a{text-decoration:none}
+.hero{background:var(--soft);border:1px solid var(--line);padding:24px;border-radius:6px}.tag{font-weight:700;letter-spacing:-.3px}.hero h2{font-size:27px;margin:4px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}.metric{display:flex;flex-direction:column;gap:5px;border-top:2px solid #748794;padding:12px 0;min-width:0}.number{font-size:32px;font-weight:650;letter-spacing:-1px}
+ul{padding-left:22px}li{margin:8px 0}.bar{height:16px;border-radius:2px;background:#e4e9ec;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:#536e80}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:11px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left;white-space:normal}
+.scroll{overflow-x:auto}.note{border-left:3px solid #b8c2c9;padding:8px 16px;margin:20px 0}.warning{border-color:#9b674f;background:#fbf6f3}dl{display:grid;grid-template-columns:160px 1fr;gap:8px}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fields label{display:block;font-size:14px}.fields input,select{display:block;width:100%;font:inherit;padding:10px;border:1px solid #bdc7ce;border-radius:4px;background:#fff;color:var(--ink)}button{font:inherit;padding:10px 18px;border:1px solid #34566b;border-radius:4px;background:#34566b;color:#fff;cursor:pointer;margin-top:14px}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #a7c1d2;outline-offset:3px}.calc-output{margin-top:14px;padding:14px;background:var(--soft);min-height:55px}.calc-output:empty{display:none}.danger-text{color:#8a3e2c}.chart{width:100%;height:auto;border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;color:var(--muted);font-size:13px}details{margin:12px 0}svg{width:100%;height:auto}code{font-size:12px;overflow-wrap:anywhere}
+@media(max-width:650px){main{padding:22px 17px}.grid{grid-template-columns:1fr;gap:5px}.metric{display:grid;grid-template-columns:1fr 1fr}.metric small{grid-column:1/-1}.fields{grid-template-columns:1fr}dl{grid-template-columns:110px 1fr}h1{font-size:22px}nav{gap:12px}}
+
+:root{--bg:#fbfbfa;--card:#fff;--ink:#1d2329;--muted:#6b737b;--line:#e4e6e8;--soft:#f2f3f4;
+--danger:#b42318;--danger-bg:#fdf1ef;--warn:#a15c07;--warn-bg:#fdf6e9;--ok:#1d7a46;--ok-bg:#eef7f1;--stale:#7c848c;--accent:#2f5b75}
+@media (prefers-color-scheme:dark){:root{--bg:#121416;--card:#1a1d20;--ink:#e8eaec;--muted:#9aa2a9;--line:#2c3136;--soft:#22262a;
+--danger:#f08a7e;--danger-bg:#2c1b19;--warn:#e0b060;--warn-bg:#2a2317;--ok:#6fcf97;--ok-bg:#16251c;--stale:#8a929a;--accent:#8fb8d2}}
+body{background:var(--bg)}main{max-width:1040px}
+.d-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.hero .tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--danger-bg);color:var(--danger)}
+.hero .tag.ok{background:var(--ok-bg);color:var(--ok)}.hero .tag.warn{background:var(--warn-bg);color:var(--warn)}
+.hero h2{font-size:15px;color:var(--muted);font-weight:600;margin:14px 0 0}
+.big{font-size:56px;font-weight:750;letter-spacing:-2px;line-height:1.05;font-variant-numeric:tabular-nums}
+.big small{font-size:18px;letter-spacing:0;color:var(--muted);font-weight:500;margin-left:6px}
+.hero .bar{height:10px;border-radius:99px;background:var(--soft);margin:14px 0 4px}.hero .bar span{border-radius:99px;background:var(--ink)}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.why{font-size:16px;margin:14px 0 6px}.next{font-size:14px;color:var(--muted);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.panel h3{font-size:14px;margin:0 0 12px;color:var(--muted);font-weight:650;letter-spacing:.2px}
+.layers{display:grid;gap:10px}
+.layer{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.layer:first-of-type{border-top:0;padding-top:0}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:5px;background:var(--ok)}
+.dot.danger{background:var(--danger)}.dot.warn{background:var(--warn)}.dot.missing{background:var(--stale)}
+.dot.stale{background:transparent;border:2px dashed var(--stale)}
+.layer b{font-size:15px}.layer .h{font-weight:650}.layer .h.danger{color:var(--danger)}.layer .h.warn{color:var(--warn)}.layer .h.ok{color:var(--ok)}.layer .h.halt{color:var(--danger)}
+.layer p{margin:2px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.age{font-size:12px;color:var(--muted);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.age.stale{color:var(--danger);font-weight:650}
+.chip{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:1px}
+.alert{border-radius:10px;padding:12px 16px;margin:18px 0;background:var(--warn-bg);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);font-size:14px}
+.alert b{color:var(--warn)}
+.chart-card{margin-top:18px}.chart-card svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:5px;border-radius:2px}
+.events{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}
+.events li{display:grid;grid-template-columns:22px 74px 1fr;gap:6px;font-size:13px;margin:4px 0;line-height:1.45}
+.events .n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ink);color:var(--card);font-size:11px;font-weight:700}
+.events .dt{color:var(--muted);font-variant-numeric:tabular-nums}
+.events .mv{font-variant-numeric:tabular-nums;font-weight:650}.neg{color:var(--danger)}.pos{color:var(--ok)}
+.calc{margin-top:18px}.calc .fields{grid-template-columns:1fr 1fr auto;align-items:end}.calc button{margin:0;height:46px}
+.calc-output{border-radius:8px}
+table.rv td,table.rv th{font-size:14px}.rv .num{font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:650}
+.pill.no{background:var(--danger-bg);color:var(--danger)}.pill.yes{background:var(--ok-bg);color:var(--ok)}.pill.part{background:var(--warn-bg);color:var(--warn)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}.kpi .v{font-size:28px;font-weight:720;font-variant-numeric:tabular-nums}.kpi .l{font-size:13px;color:var(--muted)}
+
+.fields input{background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.chart-wrap{overflow-x:auto}
+@media(max-width:760px){.chart-wrap svg{min-width:720px}.d-top{grid-template-columns:1fr}.big{font-size:46px}.events{grid-template-columns:1fr}.calc .fields{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}}
+</style></head>
+<body><main><header><h1>AI 인프라 위험 관리</h1><div class="muted">미국 종가 2026-12-04 기준 · 매일 08:00(KST) 갱신 · 투자 자문 아님</div>
+<nav><a href="index.html">오늘</a><a href="review.html">이번 하락 복기</a><a href="risk.html">주가 위험 근거</a><a href="simulation.html">시뮬레이션</a><a href="validation.html">검증</a><a href="data.html">자료 상태</a></nav></header><div id="expired" class="note warning" hidden>새 거래일 자료 확인 시한이 지났습니다. 아래 비중을 새 권고로 사용하지 말고 갱신 여부를 확인하세요.</div><h2>자료와 계산의 기준</h2><dl><dt>가격 기준일</dt><dd>2026-12-04</dd><dt>거래 달력 기준일</dt><dd>2026-12-04</dd><dt>자료 상태</dt><dd>최근 완료 거래일 자료 확인</dd><dt>실험 모형 기준일</dt><dd>2026-12-01</dd><dt>마지막 학습 정답 기준일</dt><dd>2026-11-20</dd><dt>학습 표본</dt><dd>2042</dd><dt>중복 포함 하락 표본</dt><dd>145</dd></dl><p>가격·VIX·반도체 ETF·나스닥 ETF 중 최신 필수 입력이 비면 새 비중을 제시하지 않습니다. 거래일 검증에는 휴장일·조기 폐장을 반영합니다.</p>
+<h2>장기 성장 점수와 뉴스</h2><p>장기 산업 해석에 해당하며 현재 위험 경고와 비중 상한의 입력에서 제외했습니다. 오래된 성장 점수가 만료됐다는 이유로 비중이 급변하지 않습니다.</p>
+<details><summary>재현 식별자</summary><p>모델 downside-risk-v2.1</p><p>입력 지문 <code>548f434ae052ac6f0bd90b2514c96150d36a495f69e5038acb8adfda61ab41f1</code></p><p>정책 지문 <code>840bd6402c6a0f5245681e56779b82eef8ca5b6c64a3654f963deb8364dd38b2</code></p></details>
+<footer>비중은 전체 재산이 아닌 이 테마에 배정한 운용자금 안에서의 위험자산 비율입니다. 주가 전망이나 바닥 판단으로 비중 상한을 높이지 않습니다.<br>
+가격 출처: Yahoo Finance · 변동성: VIX 종가 · 거래일: NASDAQ 거래 달력 · <a href="decision.json">계산 결과 내려받기</a></footer></main><script>const deadline="2026-12-07T22:30:00+00:00";function checkExpiry(){if(Date.now()>Date.parse(deadline)){document.getElementById('expired').hidden=false;document.querySelectorAll('.number,.experimental-value').forEach(el=>el.textContent='확인 필요');document.querySelectorAll('.bar').forEach(el=>el.hidden=true);const button=document.getElementById('calculate');if(button)button.disabled=true;const output=document.getElementById('calc-output');if(output)output.textContent='자료 갱신 확인 전에는 금액 환산을 중단합니다.';const tag=document.querySelector('.hero .tag');if(tag)tag.textContent='거래일 자료 갱신 확인 필요';const action=document.querySelector('.hero h2');if(action)action.textContent='가격 자료 갱신 여부를 확인한 뒤 다시 계산합니다.';const sentence=document.getElementById('current-action');if(sentence)sentence.textContent='현재 유효한 비중 판단이 없습니다. 이전 기준일의 상한을 새 권고로 사용하지 마세요.';['current-evidence','current-recovery','current-event'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});}}checkExpiry();setTimeout(checkExpiry,Math.max(0,Date.parse(deadline)-Date.now()+30));setInterval(checkExpiry,60000);</script></body></html>

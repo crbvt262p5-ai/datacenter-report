@@ -1,0 +1,1863 @@
+{
+  "version": "downside-risk-v2.1",
+  "generated_at": "2026-11-22T18:20:02.261431+00:00",
+  "as_of": "2026-11-20",
+  "accounting": "stock shares and cash, all stock turnover fees, next open, no borrowing",
+  "historical": {
+    "guard": {
+      "full": {
+        "total_return": 2.8055,
+        "cagr": 0.2149,
+        "vol_annual": 0.1523,
+        "sharpe": 1.355,
+        "max_drawdown": -0.168,
+        "calmar": 1.279,
+        "final_equity": 3.8055,
+        "turnover": 36.645,
+        "mean_exposure": 0.6621,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.3453,
+          "cagr": 0.3468,
+          "vol_annual": 0.1659,
+          "sharpe": 1.879,
+          "max_drawdown": -0.141,
+          "calmar": 2.46,
+          "final_equity": 1.3453,
+          "turnover": 5.901,
+          "mean_exposure": 0.6736,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.2928,
+          "cagr": 0.2928,
+          "vol_annual": 0.1465,
+          "sharpe": 1.827,
+          "max_drawdown": -0.0678,
+          "calmar": 4.319,
+          "final_equity": 1.2928,
+          "turnover": 5.352,
+          "mean_exposure": 0.8602,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.1315,
+          "cagr": -0.132,
+          "vol_annual": 0.0933,
+          "sharpe": -1.471,
+          "max_drawdown": -0.1615,
+          "calmar": -0.817,
+          "final_equity": 0.8685,
+          "turnover": 2.209,
+          "mean_exposure": 0.2778,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.5048,
+          "cagr": 0.5098,
+          "vol_annual": 0.1579,
+          "sharpe": 2.689,
+          "max_drawdown": -0.0853,
+          "calmar": 5.978,
+          "final_equity": 1.5048,
+          "turnover": 5.529,
+          "mean_exposure": 0.7699,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.4221,
+          "cagr": 0.4221,
+          "vol_annual": 0.174,
+          "sharpe": 2.112,
+          "max_drawdown": -0.095,
+          "calmar": 4.442,
+          "final_equity": 1.4221,
+          "turnover": 6.188,
+          "mean_exposure": 0.7957,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.2288,
+          "cagr": 0.2308,
+          "vol_annual": 0.172,
+          "sharpe": 1.295,
+          "max_drawdown": -0.1324,
+          "calmar": 1.743,
+          "final_equity": 1.2288,
+          "turnover": 5.123,
+          "mean_exposure": 0.6777,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": -0.0419,
+          "cagr": -0.047,
+          "vol_annual": 0.1375,
+          "sharpe": -0.281,
+          "max_drawdown": -0.1487,
+          "calmar": -0.316,
+          "final_equity": 0.9581,
+          "turnover": 6.343,
+          "mean_exposure": 0.5692,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.0299,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.0299,
+        "calmar": null,
+        "final_equity": 0.9701,
+        "turnover": 0.032,
+        "mean_exposure": 0.25,
+        "sessions": 5
+      }
+    },
+    "legacy": {
+      "full": {
+        "total_return": 3.6751,
+        "cagr": 0.2519,
+        "vol_annual": 0.2212,
+        "sharpe": 1.127,
+        "max_drawdown": -0.3186,
+        "calmar": 0.791,
+        "final_equity": 4.6751,
+        "turnover": 42.021,
+        "mean_exposure": 0.8743,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.441,
+          "cagr": 0.4431,
+          "vol_annual": 0.2879,
+          "sharpe": 1.421,
+          "max_drawdown": -0.2557,
+          "calmar": 1.733,
+          "final_equity": 1.441,
+          "turnover": 6.087,
+          "mean_exposure": 0.9056,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.3698,
+          "cagr": 0.3698,
+          "vol_annual": 0.1652,
+          "sharpe": 1.988,
+          "max_drawdown": -0.0838,
+          "calmar": 4.412,
+          "final_equity": 1.3698,
+          "turnover": 3.584,
+          "mean_exposure": 0.9626,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.2765,
+          "cagr": -0.2775,
+          "vol_annual": 0.2375,
+          "sharpe": -1.249,
+          "max_drawdown": -0.3107,
+          "calmar": -0.893,
+          "final_equity": 0.7235,
+          "turnover": 7.164,
+          "mean_exposure": 0.7156,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.7306,
+          "cagr": 0.7382,
+          "vol_annual": 0.1927,
+          "sharpe": 2.968,
+          "max_drawdown": -0.0877,
+          "calmar": 8.417,
+          "final_equity": 1.7306,
+          "turnover": 3.914,
+          "mean_exposure": 0.9411,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.4955,
+          "cagr": 0.4955,
+          "vol_annual": 0.2064,
+          "sharpe": 2.054,
+          "max_drawdown": -0.1448,
+          "calmar": 3.423,
+          "final_equity": 1.4955,
+          "turnover": 4.809,
+          "mean_exposure": 0.9166,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.2944,
+          "cagr": 0.2971,
+          "vol_annual": 0.215,
+          "sharpe": 1.319,
+          "max_drawdown": -0.201,
+          "calmar": 1.478,
+          "final_equity": 1.2944,
+          "turnover": 7.04,
+          "mean_exposure": 0.8122,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": -0.0228,
+          "cagr": -0.0256,
+          "vol_annual": 0.2215,
+          "sharpe": -0.006,
+          "max_drawdown": -0.1898,
+          "calmar": -0.135,
+          "final_equity": 0.9772,
+          "turnover": 9.423,
+          "mean_exposure": 0.8651,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.0677,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.0677,
+        "calmar": null,
+        "final_equity": 0.9323,
+        "turnover": 0.058,
+        "mean_exposure": 0.5704,
+        "sessions": 5
+      }
+    },
+    "fixed65": {
+      "full": {
+        "total_return": 2.4624,
+        "cagr": 0.1983,
+        "vol_annual": 0.1764,
+        "sharpe": 1.114,
+        "max_drawdown": -0.2531,
+        "calmar": 0.784,
+        "final_equity": 3.4624,
+        "turnover": 14.604,
+        "mean_exposure": 0.65,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.3446,
+          "cagr": 0.3462,
+          "vol_annual": 0.2358,
+          "sharpe": 1.38,
+          "max_drawdown": -0.215,
+          "calmar": 1.61,
+          "final_equity": 1.3446,
+          "turnover": 2.636,
+          "mean_exposure": 0.65,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.2602,
+          "cagr": 0.2602,
+          "vol_annual": 0.1107,
+          "sharpe": 2.145,
+          "max_drawdown": -0.0599,
+          "calmar": 4.343,
+          "final_equity": 1.2602,
+          "turnover": 1.645,
+          "mean_exposure": 0.65,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.1831,
+          "cagr": -0.1838,
+          "vol_annual": 0.2149,
+          "sharpe": -0.838,
+          "max_drawdown": -0.2503,
+          "calmar": -0.734,
+          "final_equity": 0.8169,
+          "turnover": 2.197,
+          "mean_exposure": 0.65,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.4786,
+          "cagr": 0.4833,
+          "vol_annual": 0.1325,
+          "sharpe": 3.043,
+          "max_drawdown": -0.0649,
+          "calmar": 7.443,
+          "final_equity": 1.4786,
+          "turnover": 1.827,
+          "mean_exposure": 0.65,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.3843,
+          "cagr": 0.3843,
+          "vol_annual": 0.1472,
+          "sharpe": 2.284,
+          "max_drawdown": -0.0946,
+          "calmar": 4.063,
+          "final_equity": 1.3843,
+          "turnover": 2.023,
+          "mean_exposure": 0.65,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.195,
+          "cagr": 0.1967,
+          "vol_annual": 0.1893,
+          "sharpe": 1.043,
+          "max_drawdown": -0.1953,
+          "calmar": 1.007,
+          "final_equity": 1.195,
+          "turnover": 2.052,
+          "mean_exposure": 0.65,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": 0.0226,
+          "cagr": 0.0255,
+          "vol_annual": 0.1679,
+          "sharpe": 0.234,
+          "max_drawdown": -0.1423,
+          "calmar": 0.179,
+          "final_equity": 1.0226,
+          "turnover": 2.224,
+          "mean_exposure": 0.65,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.0768,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.0768,
+        "calmar": null,
+        "final_equity": 0.9232,
+        "turnover": 0.065,
+        "mean_exposure": 0.65,
+        "sessions": 5
+      }
+    },
+    "hold": {
+      "full": {
+        "total_return": 5.2334,
+        "cagr": 0.3055,
+        "vol_annual": 0.2713,
+        "sharpe": 1.119,
+        "max_drawdown": -0.3712,
+        "calmar": 0.823,
+        "final_equity": 6.2334,
+        "turnover": 21.227,
+        "mean_exposure": 1.0,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.5575,
+          "cagr": 0.5603,
+          "vol_annual": 0.3627,
+          "sharpe": 1.41,
+          "max_drawdown": -0.3157,
+          "calmar": 1.774,
+          "final_equity": 1.5575,
+          "turnover": 3.314,
+          "mean_exposure": 1.0,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.4206,
+          "cagr": 0.4206,
+          "vol_annual": 0.1705,
+          "sharpe": 2.146,
+          "max_drawdown": -0.0909,
+          "calmar": 4.625,
+          "final_equity": 1.4206,
+          "turnover": 2.465,
+          "mean_exposure": 1.0,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.2807,
+          "cagr": -0.2817,
+          "vol_annual": 0.3304,
+          "sharpe": -0.836,
+          "max_drawdown": -0.3676,
+          "calmar": -0.766,
+          "final_equity": 0.7193,
+          "turnover": 3.19,
+          "mean_exposure": 1.0,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.8119,
+          "cagr": 0.8206,
+          "vol_annual": 0.204,
+          "sharpe": 3.042,
+          "max_drawdown": -0.0992,
+          "calmar": 8.275,
+          "final_equity": 1.8119,
+          "turnover": 2.752,
+          "mean_exposure": 1.0,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.6322,
+          "cagr": 0.6322,
+          "vol_annual": 0.2268,
+          "sharpe": 2.275,
+          "max_drawdown": -0.1437,
+          "calmar": 4.399,
+          "final_equity": 1.6322,
+          "turnover": 3.088,
+          "mean_exposure": 1.0,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.2919,
+          "cagr": 0.2946,
+          "vol_annual": 0.2908,
+          "sharpe": 1.033,
+          "max_drawdown": -0.288,
+          "calmar": 1.023,
+          "final_equity": 1.2919,
+          "turnover": 3.08,
+          "mean_exposure": 1.0,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": 0.0251,
+          "cagr": 0.0283,
+          "vol_annual": 0.2583,
+          "sharpe": 0.237,
+          "max_drawdown": -0.2128,
+          "calmar": 0.133,
+          "final_equity": 1.0251,
+          "turnover": 3.339,
+          "mean_exposure": 1.0,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.1169,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.1169,
+        "calmar": null,
+        "final_equity": 0.8831,
+        "turnover": 0.088,
+        "mean_exposure": 1.0,
+        "sessions": 5
+      }
+    },
+    "trend50": {
+      "full": {
+        "total_return": 4.2529,
+        "cagr": 0.2733,
+        "vol_annual": 0.2045,
+        "sharpe": 1.285,
+        "max_drawdown": -0.2597,
+        "calmar": 1.053,
+        "final_equity": 5.2529,
+        "turnover": 69.489,
+        "mean_exposure": 0.8627,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.4892,
+          "cagr": 0.4916,
+          "vol_annual": 0.2485,
+          "sharpe": 1.735,
+          "max_drawdown": -0.2162,
+          "calmar": 2.274,
+          "final_equity": 1.4892,
+          "turnover": 10.798,
+          "mean_exposure": 0.9203,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.3455,
+          "cagr": 0.3455,
+          "vol_annual": 0.1581,
+          "sharpe": 1.957,
+          "max_drawdown": -0.079,
+          "calmar": 4.374,
+          "final_equity": 1.3455,
+          "turnover": 8.243,
+          "mean_exposure": 0.9444,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.2139,
+          "cagr": -0.2147,
+          "vol_annual": 0.2111,
+          "sharpe": -1.039,
+          "max_drawdown": -0.2553,
+          "calmar": -0.841,
+          "final_equity": 0.7861,
+          "turnover": 9.007,
+          "mean_exposure": 0.6534,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.7419,
+          "cagr": 0.7496,
+          "vol_annual": 0.1902,
+          "sharpe": 3.039,
+          "max_drawdown": -0.0774,
+          "calmar": 9.684,
+          "final_equity": 1.7419,
+          "turnover": 8.481,
+          "mean_exposure": 0.936,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.4981,
+          "cagr": 0.4981,
+          "vol_annual": 0.2033,
+          "sharpe": 2.091,
+          "max_drawdown": -0.1282,
+          "calmar": 3.885,
+          "final_equity": 1.4981,
+          "turnover": 10.68,
+          "mean_exposure": 0.9405,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.3087,
+          "cagr": 0.3115,
+          "vol_annual": 0.2188,
+          "sharpe": 1.35,
+          "max_drawdown": -0.2035,
+          "calmar": 1.531,
+          "final_equity": 1.3087,
+          "turnover": 7.959,
+          "mean_exposure": 0.838,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": -0.0235,
+          "cagr": -0.0264,
+          "vol_annual": 0.1857,
+          "sharpe": -0.051,
+          "max_drawdown": -0.1891,
+          "calmar": -0.14,
+          "final_equity": 0.9765,
+          "turnover": 14.32,
+          "mean_exposure": 0.7991,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.0594,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.0594,
+        "calmar": null,
+        "final_equity": 0.9406,
+        "turnover": 0.054,
+        "mean_exposure": 0.5,
+        "sessions": 5
+      }
+    },
+    "buy_hold_unrebalanced": {
+      "full": {
+        "total_return": 5.8753,
+        "cagr": 0.3242,
+        "vol_annual": 0.3238,
+        "sharpe": 1.031,
+        "max_drawdown": -0.4008,
+        "calmar": 0.809,
+        "final_equity": 6.8753,
+        "turnover": 0.003,
+        "mean_exposure": 1.0,
+        "sessions": 1730
+      },
+      "years": {
+        "2020": {
+          "total_return": 0.5232,
+          "cagr": 0.5257,
+          "vol_annual": 0.3631,
+          "sharpe": 1.347,
+          "max_drawdown": -0.3181,
+          "calmar": 1.653,
+          "final_equity": 1.5232,
+          "turnover": 0.003,
+          "mean_exposure": 1.0,
+          "sessions": 251
+        },
+        "2021": {
+          "total_return": 0.4526,
+          "cagr": 0.4526,
+          "vol_annual": 0.1928,
+          "sharpe": 2.034,
+          "max_drawdown": -0.0948,
+          "calmar": 4.775,
+          "final_equity": 1.4526,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 252
+        },
+        "2022": {
+          "total_return": -0.2939,
+          "cagr": -0.2949,
+          "vol_annual": 0.3432,
+          "sharpe": -0.846,
+          "max_drawdown": -0.3876,
+          "calmar": -0.761,
+          "final_equity": 0.7061,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 251
+        },
+        "2023": {
+          "total_return": 0.9136,
+          "cagr": 0.9236,
+          "vol_annual": 0.2317,
+          "sharpe": 2.942,
+          "max_drawdown": -0.1283,
+          "calmar": 7.197,
+          "final_equity": 1.9136,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 250
+        },
+        "2024": {
+          "total_return": 0.8902,
+          "cagr": 0.8902,
+          "vol_annual": 0.3308,
+          "sharpe": 2.091,
+          "max_drawdown": -0.1977,
+          "calmar": 4.504,
+          "final_equity": 1.8902,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 252
+        },
+        "2025": {
+          "total_return": 0.3523,
+          "cagr": 0.3556,
+          "vol_annual": 0.3944,
+          "sharpe": 0.971,
+          "max_drawdown": -0.3622,
+          "calmar": 0.982,
+          "final_equity": 1.3523,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 250
+        },
+        "2026": {
+          "total_return": -0.1003,
+          "cagr": -0.1122,
+          "vol_annual": 0.3618,
+          "sharpe": -0.146,
+          "max_drawdown": -0.3728,
+          "calmar": -0.301,
+          "final_equity": 0.8997,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 224
+        }
+      },
+      "november_week": {
+        "total_return": -0.1544,
+        "cagr": null,
+        "vol_annual": null,
+        "sharpe": null,
+        "max_drawdown": -0.1544,
+        "calmar": null,
+        "final_equity": 0.8456,
+        "turnover": 0.0,
+        "mean_exposure": 1.0,
+        "sessions": 5
+      }
+    }
+  },
+  "rolling": {
+    "legacy": {
+      "window_sessions": 252,
+      "windows": 1479,
+      "return_outperformance_share": 0.2244759972954699,
+      "smaller_drawdown_share": 0.9993238674780257,
+      "overlapping_not_independent": true
+    },
+    "fixed65": {
+      "window_sessions": 252,
+      "windows": 1479,
+      "return_outperformance_share": 0.6808654496281271,
+      "smaller_drawdown_share": 0.5145368492224476,
+      "overlapping_not_independent": true
+    },
+    "hold": {
+      "window_sessions": 252,
+      "windows": 1479,
+      "return_outperformance_share": 0.18931710615280595,
+      "smaller_drawdown_share": 1.0,
+      "overlapping_not_independent": true
+    },
+    "trend50": {
+      "window_sessions": 252,
+      "windows": 1479,
+      "return_outperformance_share": 0.17917511832319136,
+      "smaller_drawdown_share": 0.8749154834347532,
+      "overlapping_not_independent": true
+    }
+  },
+  "paired_uncertainty": {
+    "legacy": {
+      "replicates": 2000,
+      "block_sessions": 63,
+      "sharpe_difference_95pct": [
+        -0.11029449316920822,
+        0.5111489056344546
+      ],
+      "drawdown_difference_95pct": [
+        0.047993004624684435,
+        0.2407251723865187
+      ],
+      "share_smaller_drawdown": 0.9995,
+      "method": "paired realized-return uncertainty, not recomputed path simulation"
+    },
+    "fixed65": {
+      "replicates": 2000,
+      "block_sessions": 63,
+      "sharpe_difference_95pct": [
+        -0.16530912714718468,
+        0.5952682764217208
+      ],
+      "drawdown_difference_95pct": [
+        -0.0011562716779474457,
+        0.17444186744599247
+      ],
+      "share_smaller_drawdown": 0.9725,
+      "method": "paired realized-return uncertainty, not recomputed path simulation"
+    },
+    "trend50": {
+      "replicates": 2000,
+      "block_sessions": 63,
+      "sharpe_difference_95pct": [
+        -0.16346945025393206,
+        0.2866795742288778
+      ],
+      "drawdown_difference_95pct": [
+        0.024822633269183873,
+        0.16319291955016652
+      ],
+      "share_smaller_drawdown": 0.9985,
+      "method": "paired realized-return uncertainty, not recomputed path simulation"
+    }
+  },
+  "execution_sensitivity": [
+    {
+      "cost_bps": 0,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.9476,
+      "cagr": 0.2214,
+      "vol_annual": 0.1523,
+      "sharpe": 1.39,
+      "max_drawdown": -0.166,
+      "calmar": 1.334,
+      "final_equity": 3.9476,
+      "turnover": 36.648,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 0,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.2273,
+      "cagr": 0.2337,
+      "vol_annual": 0.1523,
+      "sharpe": 1.456,
+      "max_drawdown": -0.1518,
+      "calmar": 1.54,
+      "final_equity": 4.2273,
+      "turnover": 36.649,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 0,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.9618,
+      "cagr": 0.2222,
+      "vol_annual": 0.1529,
+      "sharpe": 1.389,
+      "max_drawdown": -0.1664,
+      "calmar": 1.335,
+      "final_equity": 3.9618,
+      "turnover": 36.854,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 0,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.242,
+      "cagr": 0.2344,
+      "vol_annual": 0.1529,
+      "sharpe": 1.454,
+      "max_drawdown": -0.1523,
+      "calmar": 1.539,
+      "final_equity": 4.242,
+      "turnover": 36.856,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 0,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.0,
+      "total_return": 3.0853,
+      "cagr": 0.2278,
+      "vol_annual": 0.1537,
+      "sharpe": 1.413,
+      "max_drawdown": -0.159,
+      "calmar": 1.433,
+      "final_equity": 4.0853,
+      "turnover": 36.87,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 0,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.3739,
+      "cagr": 0.2401,
+      "vol_annual": 0.1537,
+      "sharpe": 1.478,
+      "max_drawdown": -0.1448,
+      "calmar": 1.658,
+      "final_equity": 4.3739,
+      "turnover": 36.872,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.8055,
+      "cagr": 0.2149,
+      "vol_annual": 0.1523,
+      "sharpe": 1.355,
+      "max_drawdown": -0.168,
+      "calmar": 1.279,
+      "final_equity": 3.8055,
+      "turnover": 36.645,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.0752,
+      "cagr": 0.2271,
+      "vol_annual": 0.1523,
+      "sharpe": 1.421,
+      "max_drawdown": -0.1538,
+      "calmar": 1.476,
+      "final_equity": 4.0752,
+      "turnover": 36.646,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.8184,
+      "cagr": 0.2157,
+      "vol_annual": 0.1529,
+      "sharpe": 1.354,
+      "max_drawdown": -0.1685,
+      "calmar": 1.28,
+      "final_equity": 3.8184,
+      "turnover": 36.852,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.0885,
+      "cagr": 0.2278,
+      "vol_annual": 0.1529,
+      "sharpe": 1.42,
+      "max_drawdown": -0.1544,
+      "calmar": 1.476,
+      "final_equity": 4.0885,
+      "turnover": 36.853,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.9374,
+      "cagr": 0.2212,
+      "vol_annual": 0.1537,
+      "sharpe": 1.378,
+      "max_drawdown": -0.1611,
+      "calmar": 1.373,
+      "final_equity": 3.9374,
+      "turnover": 36.868,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 10,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.03,
+      "total_return": 3.2156,
+      "cagr": 0.2335,
+      "vol_annual": 0.1537,
+      "sharpe": 1.443,
+      "max_drawdown": -0.1469,
+      "calmar": 1.589,
+      "final_equity": 4.2156,
+      "turnover": 36.869,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.602,
+      "cagr": 0.2052,
+      "vol_annual": 0.1523,
+      "sharpe": 1.303,
+      "max_drawdown": -0.171,
+      "calmar": 1.2,
+      "final_equity": 3.602,
+      "turnover": 36.641,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.8572,
+      "cagr": 0.2173,
+      "vol_annual": 0.1522,
+      "sharpe": 1.369,
+      "max_drawdown": -0.1569,
+      "calmar": 1.385,
+      "final_equity": 3.8572,
+      "turnover": 36.642,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.613,
+      "cagr": 0.2059,
+      "vol_annual": 0.1529,
+      "sharpe": 1.302,
+      "max_drawdown": -0.1715,
+      "calmar": 1.201,
+      "final_equity": 3.613,
+      "turnover": 36.848,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.8687,
+      "cagr": 0.218,
+      "vol_annual": 0.1528,
+      "sharpe": 1.367,
+      "max_drawdown": -0.1574,
+      "calmar": 1.384,
+      "final_equity": 3.8687,
+      "turnover": 36.849,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.7256,
+      "cagr": 0.2114,
+      "vol_annual": 0.1537,
+      "sharpe": 1.325,
+      "max_drawdown": -0.1642,
+      "calmar": 1.288,
+      "final_equity": 3.7256,
+      "turnover": 36.864,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 25,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.9888,
+      "cagr": 0.2236,
+      "vol_annual": 0.1537,
+      "sharpe": 1.39,
+      "max_drawdown": -0.1501,
+      "calmar": 1.49,
+      "final_equity": 3.9888,
+      "turnover": 36.865,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.2866,
+      "cagr": 0.1892,
+      "vol_annual": 0.1522,
+      "sharpe": 1.215,
+      "max_drawdown": -0.176,
+      "calmar": 1.075,
+      "final_equity": 3.2866,
+      "turnover": 36.635,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 1,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.5195,
+      "cagr": 0.2012,
+      "vol_annual": 0.1522,
+      "sharpe": 1.281,
+      "max_drawdown": -0.162,
+      "calmar": 1.242,
+      "final_equity": 3.5195,
+      "turnover": 36.636,
+      "mean_exposure": 0.6621,
+      "sessions": 1730
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.295,
+      "cagr": 0.1898,
+      "vol_annual": 0.1528,
+      "sharpe": 1.214,
+      "max_drawdown": -0.1765,
+      "calmar": 1.075,
+      "final_equity": 3.295,
+      "turnover": 36.841,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 2,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.5281,
+      "cagr": 0.2017,
+      "vol_annual": 0.1528,
+      "sharpe": 1.28,
+      "max_drawdown": -0.1626,
+      "calmar": 1.241,
+      "final_equity": 3.5281,
+      "turnover": 36.842,
+      "mean_exposure": 0.6624,
+      "sessions": 1729
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.0,
+      "total_return": 2.3975,
+      "cagr": 0.1953,
+      "vol_annual": 0.1537,
+      "sharpe": 1.238,
+      "max_drawdown": -0.1693,
+      "calmar": 1.153,
+      "final_equity": 3.3975,
+      "turnover": 36.857,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    },
+    {
+      "cost_bps": 50,
+      "execution_lag": 3,
+      "assumed_cash_annual": 0.03,
+      "total_return": 2.6375,
+      "cagr": 0.2072,
+      "vol_annual": 0.1537,
+      "sharpe": 1.303,
+      "max_drawdown": -0.1553,
+      "calmar": 1.335,
+      "final_equity": 3.6375,
+      "turnover": 36.858,
+      "mean_exposure": 0.6626,
+      "sessions": 1728
+    }
+  ],
+  "perturbations": {
+    "n": 64,
+    "percentiles_10_50_90": [
+      [
+        0.19279,
+        -0.19118000000000002,
+        1.3172000000000001
+      ],
+      [
+        0.2123,
+        -0.1639,
+        1.3725
+      ],
+      [
+        0.22918,
+        -0.14705000000000001,
+        1.4264999999999999
+      ]
+    ],
+    "columns": [
+      "cagr",
+      "max_drawdown",
+      "sharpe"
+    ],
+    "share_smaller_drawdown_than_legacy": 1.0,
+    "share_smaller_drawdown_than_fixed65": 1.0
+  },
+  "joint_path_simulation": {
+    "n": 200,
+    "horizon_sessions": 252,
+    "source_pool": "2020-2023 joint adjusted OHLC, stationary blocks mean20",
+    "no_forecast_claim": true,
+    "guard_return_p10_p50_p90": [
+      -0.026299999999999997,
+      0.1885,
+      0.5415
+    ],
+    "guard_mdd_p10_p50_p90": [
+      -0.15633,
+      -0.10830000000000001,
+      -0.07481
+    ],
+    "share_smaller_mdd_than_hold": 0.97,
+    "share_smaller_mdd_than_fixed65": 0.625,
+    "share_better_return_than_fixed65": 0.53
+  },
+  "transfer": {
+    "QQQ": {
+      "guard": {
+        "full": {
+          "total_return": 4.3512,
+          "cagr": 0.0699,
+          "vol_annual": 0.1232,
+          "sharpe": 0.61,
+          "max_drawdown": -0.2558,
+          "calmar": 0.273,
+          "final_equity": 5.3512,
+          "turnover": 97.686,
+          "mean_exposure": 0.6625,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 1.1518,
+          "cagr": 0.0492,
+          "vol_annual": 0.1176,
+          "sharpe": 0.467,
+          "max_drawdown": -0.2558,
+          "calmar": 0.192,
+          "final_equity": 2.1518,
+          "turnover": 62.353,
+          "mean_exposure": 0.6559,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.1542,
+          "cagr": -0.1536,
+          "vol_annual": 0.1224,
+          "sharpe": -1.301,
+          "max_drawdown": -0.1993,
+          "calmar": -0.771,
+          "final_equity": 0.8458,
+          "turnover": 3.084,
+          "mean_exposure": 0.3473,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.29,
+          "cagr": 0.2887,
+          "vol_annual": 0.1687,
+          "sharpe": 1.589,
+          "max_drawdown": -0.1443,
+          "calmar": 2.001,
+          "final_equity": 1.29,
+          "turnover": 4.646,
+          "mean_exposure": 0.6302,
+          "sessions": 253
+        }
+      },
+      "hold": {
+        "full": {
+          "total_return": 16.4219,
+          "cagr": 0.122,
+          "vol_annual": 0.2281,
+          "sharpe": 0.619,
+          "max_drawdown": -0.534,
+          "calmar": 0.228,
+          "final_equity": 17.4219,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 3.2182,
+          "cagr": 0.0944,
+          "vol_annual": 0.2215,
+          "sharpe": 0.518,
+          "max_drawdown": -0.534,
+          "calmar": 0.177,
+          "final_equity": 4.2182,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.4173,
+          "cagr": -0.416,
+          "vol_annual": 0.3993,
+          "sharpe": -1.148,
+          "max_drawdown": -0.4999,
+          "calmar": -0.832,
+          "final_equity": 0.5827,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.4841,
+          "cagr": 0.4817,
+          "vol_annual": 0.3563,
+          "sharpe": 1.284,
+          "max_drawdown": -0.2856,
+          "calmar": 1.687,
+          "final_equity": 1.4841,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        }
+      },
+      "fixed65": {
+        "full": {
+          "total_return": 6.3532,
+          "cagr": 0.0837,
+          "vol_annual": 0.1482,
+          "sharpe": 0.616,
+          "max_drawdown": -0.3807,
+          "calmar": 0.22,
+          "final_equity": 7.3532,
+          "turnover": 14.676,
+          "mean_exposure": 0.65,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 1.7828,
+          "cagr": 0.0662,
+          "vol_annual": 0.1439,
+          "sharpe": 0.518,
+          "max_drawdown": -0.3807,
+          "calmar": 0.174,
+          "final_equity": 2.7828,
+          "turnover": 9.302,
+          "mean_exposure": 0.65,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.283,
+          "cagr": -0.282,
+          "vol_annual": 0.2592,
+          "sharpe": -1.149,
+          "max_drawdown": -0.3522,
+          "calmar": -0.801,
+          "final_equity": 0.717,
+          "turnover": 1.065,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.3073,
+          "cagr": 0.3059,
+          "vol_annual": 0.2316,
+          "sharpe": 1.269,
+          "max_drawdown": -0.1934,
+          "calmar": 1.582,
+          "final_equity": 1.3073,
+          "turnover": 0.853,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        }
+      }
+    },
+    "SPY": {
+      "guard": {
+        "full": {
+          "total_return": 3.6035,
+          "cagr": 0.0634,
+          "vol_annual": 0.1015,
+          "sharpe": 0.656,
+          "max_drawdown": -0.2517,
+          "calmar": 0.252,
+          "final_equity": 4.6035,
+          "turnover": 83.541,
+          "mean_exposure": 0.7126,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 1.3187,
+          "cagr": 0.0541,
+          "vol_annual": 0.0972,
+          "sharpe": 0.591,
+          "max_drawdown": -0.2517,
+          "calmar": 0.215,
+          "final_equity": 2.3187,
+          "turnover": 54.142,
+          "mean_exposure": 0.6994,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.1278,
+          "cagr": -0.1273,
+          "vol_annual": 0.1126,
+          "sharpe": -1.154,
+          "max_drawdown": -0.1746,
+          "calmar": -0.729,
+          "final_equity": 0.8722,
+          "turnover": 2.299,
+          "mean_exposure": 0.3398,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.0566,
+          "cagr": 0.0564,
+          "vol_annual": 0.1516,
+          "sharpe": 0.438,
+          "max_drawdown": -0.1617,
+          "calmar": 0.349,
+          "final_equity": 1.0566,
+          "turnover": 5.019,
+          "mean_exposure": 0.6776,
+          "sessions": 253
+        }
+      },
+      "hold": {
+        "full": {
+          "total_return": 8.2543,
+          "cagr": 0.0937,
+          "vol_annual": 0.1893,
+          "sharpe": 0.568,
+          "max_drawdown": -0.5519,
+          "calmar": 0.17,
+          "final_equity": 9.2543,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 2.1352,
+          "cagr": 0.0742,
+          "vol_annual": 0.1887,
+          "sharpe": 0.474,
+          "max_drawdown": -0.5519,
+          "calmar": 0.134,
+          "final_equity": 3.1352,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.3679,
+          "cagr": -0.3668,
+          "vol_annual": 0.4129,
+          "sharpe": -0.901,
+          "max_drawdown": -0.4758,
+          "calmar": -0.771,
+          "final_equity": 0.6321,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.1833,
+          "cagr": 0.1825,
+          "vol_annual": 0.334,
+          "sharpe": 0.67,
+          "max_drawdown": -0.3372,
+          "calmar": 0.541,
+          "final_equity": 1.1833,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        }
+      },
+      "fixed65": {
+        "full": {
+          "total_return": 3.6293,
+          "cagr": 0.0637,
+          "vol_annual": 0.123,
+          "sharpe": 0.563,
+          "max_drawdown": -0.3935,
+          "calmar": 0.162,
+          "final_equity": 4.6293,
+          "turnover": 11.375,
+          "mean_exposure": 0.65,
+          "sessions": 6258
+        },
+        "pre2018": {
+          "total_return": 1.2233,
+          "cagr": 0.0513,
+          "vol_annual": 0.1226,
+          "sharpe": 0.47,
+          "max_drawdown": -0.3935,
+          "calmar": 0.13,
+          "final_equity": 2.2233,
+          "turnover": 7.393,
+          "mean_exposure": 0.65,
+          "sessions": 4023
+        },
+        "2008": {
+          "total_return": -0.2439,
+          "cagr": -0.243,
+          "vol_annual": 0.2679,
+          "sharpe": -0.906,
+          "max_drawdown": -0.3322,
+          "calmar": -0.732,
+          "final_equity": 0.7561,
+          "turnover": 1.007,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.1261,
+          "cagr": 0.1256,
+          "vol_annual": 0.217,
+          "sharpe": 0.654,
+          "max_drawdown": -0.2313,
+          "calmar": 0.543,
+          "final_equity": 1.1261,
+          "turnover": 0.73,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        }
+      }
+    },
+    "SOXX": {
+      "guard": {
+        "full": {
+          "total_return": 4.3058,
+          "cagr": 0.0742,
+          "vol_annual": 0.1438,
+          "sharpe": 0.57,
+          "max_drawdown": -0.3473,
+          "calmar": 0.214,
+          "final_equity": 5.3058,
+          "turnover": 95.763,
+          "mean_exposure": 0.5249,
+          "sessions": 5873
+        },
+        "pre2018": {
+          "total_return": 1.0037,
+          "cagr": 0.0493,
+          "vol_annual": 0.1335,
+          "sharpe": 0.427,
+          "max_drawdown": -0.3473,
+          "calmar": 0.142,
+          "final_equity": 2.0037,
+          "turnover": 56.395,
+          "mean_exposure": 0.5522,
+          "sessions": 3638
+        },
+        "2008": {
+          "total_return": -0.1552,
+          "cagr": -0.1547,
+          "vol_annual": 0.1317,
+          "sharpe": -1.209,
+          "max_drawdown": -0.2307,
+          "calmar": -0.67,
+          "final_equity": 0.8448,
+          "turnover": 2.372,
+          "mean_exposure": 0.319,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.1879,
+          "cagr": 0.187,
+          "vol_annual": 0.1801,
+          "sharpe": 1.042,
+          "max_drawdown": -0.1462,
+          "calmar": 1.28,
+          "final_equity": 1.1879,
+          "turnover": 5.019,
+          "mean_exposure": 0.544,
+          "sessions": 253
+        }
+      },
+      "hold": {
+        "full": {
+          "total_return": 28.1745,
+          "cagr": 0.1557,
+          "vol_annual": 0.3134,
+          "sharpe": 0.619,
+          "max_drawdown": -0.6685,
+          "calmar": 0.233,
+          "final_equity": 29.1745,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 5873
+        },
+        "pre2018": {
+          "total_return": 3.1117,
+          "cagr": 0.1029,
+          "vol_annual": 0.2701,
+          "sharpe": 0.498,
+          "max_drawdown": -0.6685,
+          "calmar": 0.154,
+          "final_equity": 4.1117,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 3638
+        },
+        "2008": {
+          "total_return": -0.5171,
+          "cagr": -0.5157,
+          "vol_annual": 0.4562,
+          "sharpe": -1.359,
+          "max_drawdown": -0.6054,
+          "calmar": -0.852,
+          "final_equity": 0.4829,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.5272,
+          "cagr": 0.5246,
+          "vol_annual": 0.4554,
+          "sharpe": 1.156,
+          "max_drawdown": -0.3425,
+          "calmar": 1.532,
+          "final_equity": 1.5272,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 253
+        }
+      },
+      "fixed65": {
+        "full": {
+          "total_return": 10.4768,
+          "cagr": 0.1104,
+          "vol_annual": 0.2038,
+          "sharpe": 0.616,
+          "max_drawdown": -0.4976,
+          "calmar": 0.222,
+          "final_equity": 11.4768,
+          "turnover": 19.441,
+          "mean_exposure": 0.65,
+          "sessions": 5873
+        },
+        "pre2018": {
+          "total_return": 1.8441,
+          "cagr": 0.0751,
+          "vol_annual": 0.1756,
+          "sharpe": 0.5,
+          "max_drawdown": -0.4976,
+          "calmar": 0.151,
+          "final_equity": 2.8441,
+          "turnover": 10.939,
+          "mean_exposure": 0.65,
+          "sessions": 3638
+        },
+        "2008": {
+          "total_return": -0.3566,
+          "cagr": -0.3555,
+          "vol_annual": 0.297,
+          "sharpe": -1.329,
+          "max_drawdown": -0.4389,
+          "calmar": -0.81,
+          "final_equity": 0.6434,
+          "turnover": 1.46,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        },
+        "2020": {
+          "total_return": 0.3396,
+          "cagr": 0.338,
+          "vol_annual": 0.2963,
+          "sharpe": 1.132,
+          "max_drawdown": -0.2342,
+          "calmar": 1.443,
+          "final_equity": 1.3396,
+          "turnover": 1.058,
+          "mean_exposure": 0.65,
+          "sessions": 253
+        }
+      }
+    }
+  },
+  "scenario_summaries": {
+    "overnight_crash": {
+      "title": "예고 없는 야간 급락",
+      "synthetic": true,
+      "days": 71,
+      "summary": {
+        "guard": {
+          "total_return": -0.1763,
+          "cagr": -0.4976,
+          "vol_annual": 0.3776,
+          "sharpe": -1.605,
+          "max_drawdown": -0.2006,
+          "calmar": -2.48,
+          "final_equity": 0.8237,
+          "turnover": 0.772,
+          "mean_exposure": 0.3662,
+          "sessions": 71
+        },
+        "hold": {
+          "total_return": -0.0982,
+          "cagr": -0.307,
+          "vol_annual": 0.3808,
+          "sharpe": -0.746,
+          "max_drawdown": -0.2,
+          "calmar": -1.535,
+          "final_equity": 0.9018,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 71
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "fast_v": {
+      "title": "빠른 V자 반등",
+      "synthetic": true,
+      "days": 60,
+      "summary": {
+        "guard": {
+          "total_return": -0.0414,
+          "cagr": null,
+          "vol_annual": null,
+          "sharpe": null,
+          "max_drawdown": -0.1155,
+          "calmar": null,
+          "final_equity": 0.9586,
+          "turnover": 1.545,
+          "mean_exposure": 0.7276,
+          "sessions": 60
+        },
+        "hold": {
+          "total_return": 0.0408,
+          "cagr": null,
+          "vol_annual": null,
+          "sharpe": null,
+          "max_drawdown": -0.1846,
+          "calmar": null,
+          "final_equity": 1.0408,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 60
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "slow_decline": {
+      "title": "낮은 변동성의 연속 하락",
+      "synthetic": true,
+      "days": 100,
+      "summary": {
+        "guard": {
+          "total_return": -0.056,
+          "cagr": -0.1351,
+          "vol_annual": 0.0138,
+          "sharpe": -10.524,
+          "max_drawdown": -0.0653,
+          "calmar": -2.067,
+          "final_equity": 0.944,
+          "turnover": 0.789,
+          "mean_exposure": 0.3225,
+          "sessions": 100
+        },
+        "hold": {
+          "total_return": -0.1309,
+          "cagr": -0.2978,
+          "vol_annual": 0.0313,
+          "sharpe": -11.284,
+          "max_drawdown": -0.165,
+          "calmar": -1.805,
+          "final_equity": 0.8691,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 100
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "whipsaw": {
+      "title": "상하 반복 횡보",
+      "synthetic": true,
+      "days": 96,
+      "summary": {
+        "guard": {
+          "total_return": 0.0064,
+          "cagr": 0.0169,
+          "vol_annual": 0.1356,
+          "sharpe": 0.191,
+          "max_drawdown": -0.0466,
+          "calmar": 0.364,
+          "final_equity": 1.0064,
+          "turnover": 0.685,
+          "mean_exposure": 0.6719,
+          "sessions": 96
+        },
+        "hold": {
+          "total_return": -0.0,
+          "cagr": -0.0,
+          "vol_annual": 0.1904,
+          "sharpe": 0.094,
+          "max_drawdown": -0.0466,
+          "calmar": -0.0,
+          "final_equity": 1.0,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 96
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "volatility_shock": {
+      "title": "방향 없는 변동성 급증",
+      "synthetic": true,
+      "days": 80,
+      "summary": {
+        "guard": {
+          "total_return": 0.0267,
+          "cagr": 0.0866,
+          "vol_annual": 0.2519,
+          "sharpe": 0.454,
+          "max_drawdown": -0.0385,
+          "calmar": 2.252,
+          "final_equity": 1.0267,
+          "turnover": 1.179,
+          "mean_exposure": 0.3716,
+          "sessions": 80
+        },
+        "hold": {
+          "total_return": 0.0,
+          "cagr": 0.0,
+          "vol_annual": 0.6267,
+          "sharpe": 0.309,
+          "max_drawdown": -0.0385,
+          "calmar": 0.0,
+          "final_equity": 1.0,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 80
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "steady_up": {
+      "title": "꾸준한 상승",
+      "synthetic": true,
+      "days": 100,
+      "summary": {
+        "guard": {
+          "total_return": 0.1051,
+          "cagr": 0.2864,
+          "vol_annual": 0.0,
+          "sharpe": 128278849211765.72,
+          "max_drawdown": 0.0,
+          "calmar": null,
+          "final_equity": 1.1051,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 100
+        },
+        "hold": {
+          "total_return": 0.1051,
+          "cagr": 0.2864,
+          "vol_annual": 0.0,
+          "sharpe": 128278849211765.72,
+          "max_drawdown": 0.0,
+          "calmar": null,
+          "final_equity": 1.1051,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 100
+        }
+      },
+      "missing_quote_sessions": 0
+    },
+    "quote_outage": {
+      "title": "매매 시가 자료 일시 누락",
+      "synthetic": true,
+      "days": 51,
+      "summary": {
+        "guard": {
+          "total_return": -0.0907,
+          "cagr": null,
+          "vol_annual": null,
+          "sharpe": null,
+          "max_drawdown": -0.1,
+          "calmar": null,
+          "final_equity": 0.9093,
+          "turnover": 0.758,
+          "mean_exposure": 0.4314,
+          "sessions": 51
+        },
+        "hold": {
+          "total_return": -0.0633,
+          "cagr": null,
+          "vol_annual": null,
+          "sharpe": null,
+          "max_drawdown": -0.1,
+          "calmar": null,
+          "final_equity": 0.9367,
+          "turnover": 0.0,
+          "mean_exposure": 1.0,
+          "sessions": 51
+        }
+      },
+      "missing_quote_sessions": 1
+    }
+  },
+  "limitations": [
+    "retrospective design, not untouched validation",
+    "survivor stock universe",
+    "resampling preserves sampled dependence, not unseen mechanisms",
+    "ETF transfer is a different universe",
+    "no real participant usability study"
+  ],
+  "operational_metrics": {
+    "signal_days": 1731,
+    "days_at_or_below_half": 738,
+    "change_days": 279,
+    "cuts_at_least_10pp": 33,
+    "cuts_with_complete_next5": 33,
+    "cuts_followed_by_additional_5pct_close_loss": 2,
+    "definition": "New model-limit decrease >=10pp; next five close observations, index return <=-5% from signal close",
+    "interpretation": "Describes follow-on events, not a success rate for capital protection; no predictive superiority claim"
+  }
+}
