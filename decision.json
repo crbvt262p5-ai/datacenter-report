@@ -1,0 +1,216 @@
+{
+  "model_version": "downside-risk-v2.1",
+  "timestamp": "2026-12-12T12:03:06.407904+00:00",
+  "as_of": "2026-12-11",
+  "price": 646.3417795838952,
+  "data_status": "ok",
+  "risk": {
+    "state": "DEFENSIVE",
+    "label": "방어 · 낮은 노출 유지",
+    "probability": 0.23753429414366364,
+    "probability_definition": "현재 종가 대비 향후 5거래일 중 종가가 5% 이상 낮아질 확률",
+    "probability_used_for_allocation": false,
+    "probability_is_estimate": true,
+    "reasons": [
+      "실현변동성 49.1%: 위험 예산 상한 40.71%",
+      "3거래일 연속 50일선 하회",
+      "200일선 하회 및 50일 추세 하락",
+      "최근 20일 고점 대비 -8.3%, 20일선 하회",
+      "최근 63일 고점 대비 -19.0%, 50일선 하회"
+    ],
+    "binding_reasons": [
+      "200일선 하회 및 50일 추세 하락",
+      "최근 63일 고점 대비 -19.0%, 50일선 하회"
+    ],
+    "observed": {
+      "price": 646.3417795838952,
+      "ret5": -0.033850336151699745,
+      "ret20": -0.09420705932088325,
+      "dd20": -0.08339661444984225,
+      "dd63": -0.18996414961761587,
+      "vol20": 0.4912475616019247,
+      "breadth_weak": 0.8416666666666667,
+      "vix": 23.25,
+      "coverage": 0.9999999999999999
+    }
+  },
+  "allocation": {
+    "target_exposure": 0.25,
+    "cash_exposure": 0.75,
+    "risk_ceiling": 0.25,
+    "change": 0.0,
+    "basis": "theme_budget",
+    "interpretation": "upper_limit_not_current_holding",
+    "event": "unchanged",
+    "action": "현재 모델 상한은 테마 운용자금의 25%입니다. 실제 보유 비중이 더 높으면 초과분을 줄이는 기준입니다.",
+    "recovery_count": 0,
+    "recovery_rule": "20일선 위·5일 가격 상승·위험 완화 5거래일 확인 후 하루 최대 10%p 복원"
+  },
+  "training": {
+    "fit_cutoff": "2026-12-01",
+    "latest_mature_label_date": "2026-11-20",
+    "train_last_label_date": "2026-05-15",
+    "n_train": 2042,
+    "events_train": 145,
+    "n_calibration": 126,
+    "trained": true,
+    "policy_hash": "840bd6402c6a0f5245681e56779b82eef8ca5b6c64a3654f963deb8364dd38b2"
+  },
+  "policy": {
+    "horizon": 5,
+    "loss_threshold": 0.05,
+    "ridge": 1.0,
+    "calibration_sessions": 126,
+    "min_train": 200,
+    "min_events": 10,
+    "volatility_target": 0.2,
+    "probability_watch": 0.15,
+    "probability_reduce": 0.25,
+    "probability_defensive": 0.4,
+    "fast_drawdown": 0.05,
+    "deep_drawdown": 0.1,
+    "recovery_sessions": 5,
+    "increase_step": 0.1,
+    "use_probability": false
+  },
+  "data_quality": {
+    "status": "ok",
+    "expected_session": "2026-12-11",
+    "issues": [],
+    "next_refresh_deadline": "2026-12-14T22:30:00+00:00"
+  },
+  "input_sha256": "08ae0ee7be0a94c02646a10a91652d59519c1d39364a66cfbb0dd6a8224b147a",
+  "implementation_sha256": "e6b541c6a660744b66d85c6ec773b44a4233ae6904ca692a104d32810b834269",
+  "model_parameters": {
+    "version": "downside-risk-v2.1",
+    "features": [
+      "loss20",
+      "under50",
+      "drawdown63",
+      "vol20",
+      "vol_acceleration",
+      "breadth_weak",
+      "vix_stress",
+      "semi_relative_loss"
+    ],
+    "fit_cutoff": "2026-12-01",
+    "latest_mature_label_date": "2026-11-20",
+    "n_train": 2042,
+    "n_calibration": 126,
+    "events_train": 145,
+    "base_rate": 0.07724137931034483,
+    "trained": true,
+    "calibration_offset": 0.3491823451588688,
+    "policy_hash": "840bd6402c6a0f5245681e56779b82eef8ca5b6c64a3654f963deb8364dd38b2",
+    "mean": [
+      0.01622826920003293,
+      0.013761579387766027,
+      0.04605232924943424,
+      0.2238251217433821,
+      0.15079368312518118,
+      0.34559080733174763,
+      0.09668371585623257,
+      0.01462617594221388
+    ],
+    "scale": [
+      0.035471880974889194,
+      0.03184109037295871,
+      0.060803923605684186,
+      0.12034276680227761,
+      0.3010315577386518,
+      0.2978883503062733,
+      0.18729135195750393,
+      0.02258306388657295
+    ],
+    "intercept": -2.93068798764185,
+    "coefficients": [
+      0.0,
+      0.0,
+      0.0,
+      0.09193255229738603,
+      0.1368694567338935,
+      0.7683450486703607,
+      0.0,
+      0.0
+    ],
+    "train_last_label_date": "2026-05-15",
+    "calibration_first_date": "2026-05-26"
+  },
+  "universe": {
+    "수요_하이퍼스케일러": {
+      "weight": 0.3,
+      "tickers": [
+        "MSFT",
+        "GOOGL",
+        "META",
+        "AMZN"
+      ]
+    },
+    "GPU_반도체공급": {
+      "weight": 0.25,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "TSM"
+      ]
+    },
+    "전력장비_냉각": {
+      "weight": 0.2,
+      "tickers": [
+        "VRT",
+        "ETN",
+        "PWR"
+      ]
+    },
+    "전력인프라": {
+      "weight": 0.15,
+      "tickers": [
+        "GRID",
+        "XLU"
+      ]
+    },
+    "데이터센터_리츠": {
+      "weight": 0.1,
+      "tickers": [
+        "DLR",
+        "EQIX"
+      ]
+    }
+  },
+  "release": {
+    "version": "downside-risk-v2.1",
+    "validation_stage": "internal_paper_candidate",
+    "use_probability": false,
+    "mode": "risk_guard",
+    "reason": "확률 후보는 초기 검증 기준을 통과했지만 추가 Sharpe 개선이 0.004에 불과하고 표본이 중복된다. 운영 상한은 위험 가드로 결정하고 확률은 보조 정보로 기록한다.",
+    "policy_version": "frozen-policy-2026-11-22",
+    "retrospective_validation_as_of": "2026-11-20"
+  },
+  "structural_context": {
+    "used_for_allocation": false,
+    "status": "context_only",
+    "explanation": "장기 성장 점수와 뉴스는 위험 경고 및 비중 상한을 취소하지 않음"
+  },
+  "trade_signal": {
+    "direction": "STRONG_SELL",
+    "label": "방어 · 낮은 노출 유지",
+    "score": -0.75,
+    "kind": "risk_limit_state",
+    "event": "unchanged",
+    "lean_direction": "STRONG_SELL",
+    "confidence": 0.0,
+    "confidence_capped": false,
+    "confidence_definition": "위험 관리 규칙에는 예측 성공률을 부여하지 않음",
+    "timing": "next_session_open",
+    "drivers": {
+      "risk_state": "DEFENSIVE"
+    }
+  },
+  "portfolio_weight": {
+    "target_weight": 0.25,
+    "cash_weight": 0.75,
+    "basis": "theme_budget",
+    "group_weights": {}
+  },
+  "report": "방어 · 낮은 노출 유지\n현재 모델 상한은 테마 운용자금의 25%입니다. 실제 보유 비중이 더 높으면 초과분을 줄이는 기준입니다.\n실현변동성 49.1%: 위험 예산 상한 40.71%\n3거래일 연속 50일선 하회\n200일선 하회 및 50일 추세 하락\n최근 20일 고점 대비 -8.3%, 20일선 하회\n최근 63일 고점 대비 -19.0%, 50일선 하회"
+}
